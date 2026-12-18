@@ -3,9 +3,9 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309023.svg)](https://doi.org/10.5281/zenodo.25309023)
 [![Status: Preprint](https://img.shields.io/badge/status-preprint-orange.svg)]()
 
-A theoretical framework relating measurement, metric gaming, and autonomy.
-
-**This paper presents no data. It is a theory paper.**
+>A theoretical framework relating measurement, metric gaming, and autonomy.
+>
+>**This paper presents no data. It is a theory paper.**
  
 ## Summary
 
@@ -78,7 +78,7 @@ Scott, J. C. (1998). Seeing Like a State: How Certain Schemes to Improve the Hum
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25309023},
-  url          = {https://doi.org/[10.5281/zenodo.25309023},
+  url          = {https://doi.org/10.5281/zenodo.25309023},
   note         = {Preprint. Not peer-reviewed.}
 }
 ```
