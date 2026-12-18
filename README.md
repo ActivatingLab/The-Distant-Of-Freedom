@@ -43,7 +43,7 @@ Positive distance means the entity is away from the environment. The further the
 
 | Path | Description |
 |---|---|
-| `paper.pdf` | The paper, as deposited to Zenodo |
+| `theory.pdf` | The paper, as deposited to Zenodo |
 | `LICENSE` | CC BY-NC 4.0 |
 
 ### APA 7
