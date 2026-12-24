@@ -5,11 +5,11 @@
 
 >A theoretical framework relating measurement, metric gaming, and autonomy.
 >
->**<a href="https://github.com/ActivatingLab/The-Distant-Of-Freedom/blob/main/theory.pdf">This paper presents no data. It is a theory paper.</a>**
+>**This paper presents no data. It is a theory paper.**
  
 ## Summary
 
-This paper proposes that Goodhart's law and Campbell's law are two instances of a
+<a href="https://github.com/ActivatingLab/The-Distant-Of-Freedom/blob/main/theory.pdf">This paper</a> proposes that Goodhart's law and Campbell's law are two instances of a
 single mechanism: a measure degrades when it becomes a target. It extends that
 mechanism to a measure of autonomy — the distance between standards an entity sets
 for itself and standards imposed on it by its environment. The paper defines
