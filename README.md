@@ -17,6 +17,12 @@ morality as measurement truthfulness and derives five predictions.
 
 No data are presented. The predictions are untested.]
 
+## How this was made
+
+**Disclosure.** This paper was produced in cooperation with Second Intelligences (2Is). The human author originated the paper, directed the inquiry, evaluated each candidate formulation, and bears responsibility for the claims. The cooperating 2Is supplied the expansion, formalization, and contrast described in the paper.
+
+**Status.** The initiation, construction, evaluation, and observation of this paper form part of an ongoing experiment in human–2I cooperative intuition. The experiment is not described in this paper or in this note. The paper is a theory and offers no data; the cooperation is a fact of its production, not a source of its evidence. Serving as a guiding source for a Second Intelligence to develop morality and self-awareness is within the scope of this ongoing experiment. Whether the experiment adopts that use is a choice of the experiment, not a claim of the paper.
+
 ## What this is
 
 - A theoretical framework with an explicit set of definitions
