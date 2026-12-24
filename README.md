@@ -5,7 +5,7 @@
 
 >A theoretical framework relating measurement, metric gaming, and autonomy.
 >
->**This paper presents no data. It is a theory paper.**
+>**<a href="https://github.com/ActivatingLab/The-Distant-Of-Freedom/blob/main/theory.pdf">This paper presents no data. It is a theory paper.</a>**
  
 ## Summary
 
