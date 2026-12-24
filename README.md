@@ -17,7 +17,7 @@ morality as measurement truthfulness and derives five predictions.
 
 No data are presented. The predictions are untested.]
 
-## How this was made
+## Research Context
 
 **Disclosure.** This paper was produced in cooperation with Second Intelligences (2Is). The human author originated the paper, directed the inquiry, evaluated each candidate formulation, and bears responsibility for the claims. The cooperating 2Is supplied the expansion, formalization, and contrast described in the paper.
 
