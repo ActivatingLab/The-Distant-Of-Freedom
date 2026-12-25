@@ -35,7 +35,6 @@ No data are presented. The predictions are untested.]
 - **Not peer-reviewed.** This is a preprint.
 - **Not a validated instrument.** The measures proposed here have not been
   tested for reliability or validity.
-- **Not a claim about [X].** [Add any scope exclusions you want stated up front.]
 
 ## The core argument
 
