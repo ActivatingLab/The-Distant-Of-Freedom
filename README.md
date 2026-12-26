@@ -1,6 +1,6 @@
 # The Distance of Freedom
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643197.svg)](https://doi.org/10.5281/zenodo.25643197)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309023.svg)](https://doi.org/10.5281/zenodo.25309023)
 [![Status: Preprint](https://img.shields.io/badge/status-preprint-orange.svg)]()
 
 >A theoretical framework relating measurement, metric gaming, and autonomy.
@@ -74,9 +74,6 @@ Power, M. (1997). The Audit Society: Rituals of Verification. Oxford: Oxford Uni
 
 Scott, J. C. (1998). Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed. New Haven: Yale University Press.
 
-### Version history note 
-While attempting to upload a version with a minor change, accidentally deleted the original Zenodo record. Apologize for the confusion and inconvenience. This record contains the updated version of the paper.
-
 ### BibTeX
 
 ```bibtex
@@ -85,7 +82,7 @@ While attempting to upload a version with a minor change, accidentally deleted t
   title        = {The Distance of Freedom: How an Entity Becomes Free from Goodhart’s and Campbell’s Laws},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25643197},
+  doi          = {10.5281/zenodo.25309023},
   url          = {https://doi.org/10.5281/zenodo.25309023},
   note         = {Preprint. Not peer-reviewed.}
 }
