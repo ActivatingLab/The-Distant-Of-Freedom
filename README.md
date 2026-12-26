@@ -75,7 +75,7 @@ Power, M. (1997). The Audit Society: Rituals of Verification. Oxford: Oxford Uni
 Scott, J. C. (1998). Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed. New Haven: Yale University Press.
 
 ### Version history note 
-The original Zenodo version was accidentally deleted. This version is being provided to restore access to the paper; please use the DOI listed here for citation.
+While attempting to upload a version with a minor change, accidentally deleted the original Zenodo record. Apologize for the confusion and inconvenience. This record contains the updated version of the paper.
 
 ### BibTeX
 
