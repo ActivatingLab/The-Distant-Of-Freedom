@@ -15,7 +15,7 @@ mechanism to a measure of autonomy — the distance between standards an entity 
 for itself and standards imposed on it by its environment. The paper defines
 morality as measurement truthfulness and derives five predictions.
 
-No data are presented. The predictions are untested.]
+No data are presented. The predictions are untested.
 
 ## Note on Provenance
 
